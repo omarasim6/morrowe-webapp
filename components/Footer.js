@@ -28,16 +28,15 @@ export default function Footer() {
           <li><Link className={a} href="/#about">About Morrowe</Link></li>
           {LEGAL_LINKS.filter(l => l.href !== '/returns').map(l => <li key={l.href}><Link className={a} href={l.href}>{l.label}</Link></li>)}</ul></nav>
         <div><p className="eyebrow">Say hello</p><ul className={`mt-4 ${col}`}>
-          <div><p className="eyebrow">Say hello</p><ul className={`mt-4 ${col}`}>
-            <li><a className={a} href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />Instagram</a></li>
-            <li><a className={a} href={TIKTOK_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />TikTok</a></li></ul>
+          <li><a className={a} href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />Instagram</a></li>
+          <li><a className={a} href={TIKTOK_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />TikTok</a></li></ul></div>
       </div>
       <NewsletterSignup />
       <div className="wrap relative z-10 space-y-2 border-t border-cream-50/15 py-6 text-xs leading-relaxed text-cream-50/85" aria-label="University project disclosure">
-          <p><strong className="font-semibold text-sage-300">University project. Not a real store.</strong> {PROJECT.title}. By {PROJECT.author} · Course: {PROJECT.course}</p>
-          <p><strong className="font-semibold text-sage-300">Credits.</strong> Product photos and branding are rendered mockups or student-made assets. Fonts: Sora, Inter, Space Grotesk and Instrument Serif (SIL Open Font License). Icons: Lucide (ISC licence).</p>
-          <p><strong className="font-semibold text-sage-300">Privacy.</strong> Nothing you type in this demo is stored or sent anywhere. Your cart, wishlist and offer choice stay in your own browser.</p>
-        </div>
+        <p><strong className="font-semibold text-sage-300">University project. Not a real store.</strong> {PROJECT.title}. By {PROJECT.author} · Course: {PROJECT.course}</p>
+        <p><strong className="font-semibold text-sage-300">Credits.</strong> Product photos and branding are rendered mockups or student-made assets. Fonts: Sora, Inter, Space Grotesk and Instrument Serif (SIL Open Font License). Icons: Lucide (ISC licence).</p>
+        <p><strong className="font-semibold text-sage-300">Privacy.</strong> Nothing you type in this demo is stored or sent anywhere. Your cart, wishlist and offer choice stay in your own browser.</p>
+      </div>
       <div className="wrap relative z-10 flex flex-wrap items-center justify-between gap-4 border-t border-cream-50/15 py-6 text-xs text-cream-50/75">
         <p>© {new Date().getFullYear()} Morrowe.</p>
         <div className="flex items-center gap-3"><ResetDemo /><a href="#top" className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-cream-50/40 px-4 font-semibold transition hover:bg-cream-50 hover:text-forest-800"><I.ArrowUp size={16} />Back to top</a></div>
