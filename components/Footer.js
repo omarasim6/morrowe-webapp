@@ -30,7 +30,7 @@ export default function Footer() {
         <div><p className="eyebrow">Say hello</p><ul className={`mt-4 ${col}`}>
           <div><p className="eyebrow">Say hello</p><ul className={`mt-4 ${col}`}>
             <li><a className={a} href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />Instagram</a></li>
-            <li><a className={a} href={TIKTOK_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />TikTok</a></li></ul></div>
+            <li><a className={a} href={TIKTOK_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />TikTok</a></li></ul>
       </div>
       <NewsletterSignup />
       <div className="wrap relative z-10 space-y-2 border-t border-cream-50/15 py-6 text-xs leading-relaxed text-cream-50/85" aria-label="University project disclosure">
