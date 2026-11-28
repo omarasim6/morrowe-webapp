@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import ResetDemo from './demo/ResetDemo';
 import { CATEGORIES, INSTAGRAM_URL } from '@/lib/site';
+import { CATEGORIES, TIKTOK_URL } from '@/lib/site';
 import { LEGAL_LINKS } from '@/lib/legal';
 import { PROJECT } from '@/lib/demo';
 import { I } from './ui/icons';
@@ -29,6 +30,7 @@ export default function Footer() {
           {LEGAL_LINKS.filter(l => l.href !== '/returns').map(l => <li key={l.href}><Link className={a} href={l.href}>{l.label}</Link></li>)}</ul></nav>
         <div><p className="eyebrow">Say hello</p><ul className={`mt-4 ${col}`}>
           <li><a className={a} href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />Instagram</a></li></ul></div>
+          <li><a className={a} href={TIKTOK_URL} target="_blank" rel="noopener noreferrer"><I.ArrowUpRight size={16} className="mr-2" />TikTok</a></li></ul></div>
       </div>
       <NewsletterSignup />
       <div className="wrap relative z-10 space-y-2 border-t border-cream-50/15 py-6 text-xs leading-relaxed text-cream-50/85" aria-label="University project disclosure">
